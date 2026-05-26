@@ -1,0 +1,367 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 600;
+  padding: var(--space-md);
+  backdrop-filter: blur(2px);
+}
+
+.popover {
+  background: var(--md-sys-color-surface-container-low);
+  border-radius: var(--radius-xl);
+  width: 100%;
+  max-width: 480px;
+  max-height: 90vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--elevation-3);
+  animation: popIn 0.18s ease;
+}
+
+@keyframes popIn {
+  from { opacity: 0; transform: scale(0.96) translateY(8px); }
+  to   { opacity: 1; transform: scale(1)    translateY(0); }
+}
+
+/* ── Hero (top third) ─────────────────── */
+.hero {
+  position: relative;
+  height: 200px;
+  flex-shrink: 0;
+  overflow: hidden;
+  border-radius: var(--radius-xl) var(--radius-xl) 0 0;
+}
+
+.map {
+  width: 100%;
+  height: 100%;
+  border: none;
+  display: block;
+}
+
+.heroGradient {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, var(--md-sys-color-primary) 0%, var(--md-sys-color-tertiary, var(--md-sys-color-secondary)) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.heroEmoji {
+  font-size: 72px;
+  line-height: 1;
+  filter: drop-shadow(0 4px 12px rgba(0,0,0,0.25));
+}
+
+.closeBtn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(0, 0, 0, 0.45);
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s ease;
+  z-index: 1;
+}
+
+.closeBtn:hover {
+  background: rgba(0, 0, 0, 0.65);
+}
+
+/* ── Body ─────────────────────────────── */
+.body {
+  padding: var(--space-xl);
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.titleRow {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-md);
+}
+
+.titleEmoji {
+  font-size: 32px;
+  line-height: 1;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.name {
+  font-family: 'Google Sans Display', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--md-sys-color-on-surface);
+  margin: 0 0 4px;
+  line-height: 1.2;
+}
+
+.meta {
+  font-size: 13px;
+  color: var(--md-sys-color-on-surface-variant);
+  margin: 0;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.categoryChip {
+  display: inline-block;
+  padding: 1px 8px;
+  border-radius: var(--radius-full);
+  background: var(--md-sys-color-secondary-container);
+  color: var(--md-sys-color-on-secondary-container);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* ── Amount ───────────────────────────── */
+.amountRow {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-md);
+}
+
+.amountDebit {
+  font-family: 'Google Sans Display', sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--color-debit, #c62828);
+  letter-spacing: -0.5px;
+}
+
+.amountCredit {
+  font-family: 'Google Sans Display', sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--color-credit, #2e7d32);
+  letter-spacing: -0.5px;
+}
+
+.localAmount {
+  font-size: 14px;
+  color: var(--md-sys-color-on-surface-variant);
+  opacity: 0.8;
+}
+
+/* ── Detail rows ──────────────────────── */
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  border-top: 1px solid var(--md-sys-color-outline-variant);
+  padding-top: var(--space-lg);
+}
+
+.detailRow {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-md);
+}
+
+.detailIcon {
+  font-size: 16px;
+  flex-shrink: 0;
+  margin-top: 1px;
+  line-height: 1.4;
+}
+
+.detailContent {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.detailText {
+  font-size: 14px;
+  color: var(--md-sys-color-on-surface);
+  line-height: 1.5;
+}
+
+.mapsLink {
+  font-size: 12px;
+  color: var(--md-sys-color-primary);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.mapsLink:hover {
+  text-decoration: underline;
+}
+
+/* ── Category override chip states ─── */
+.categoryChipOverride {
+  background: var(--md-sys-color-tertiary-container);
+  color: var(--md-sys-color-on-tertiary-container);
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.overrideTag {
+  font-size: 10px;
+  font-weight: 500;
+  opacity: 0.75;
+  text-transform: lowercase;
+}
+
+/* ── Category edit panel ──────────── */
+.categoryEdit {
+  border-top: 1px solid var(--md-sys-color-outline-variant);
+  padding-top: var(--space-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.categoryEditHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.categoryEditLabel {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--md-sys-color-on-surface-variant);
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  flex: 1;
+}
+
+.savedBadge {
+  font-size: 12px;
+  color: #2e7d32;
+  font-weight: 600;
+}
+
+.editCategoryBtn {
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--md-sys-color-outline);
+  background: transparent;
+  color: var(--md-sys-color-on-surface-variant);
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.editCategoryBtn:hover {
+  background: var(--md-sys-color-surface-container);
+}
+
+.removeOverrideBtn {
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--md-sys-color-error);
+  background: transparent;
+  color: var(--md-sys-color-error);
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.removeOverrideBtn:hover {
+  background: rgba(211, 47, 47, 0.06);
+}
+
+.categoryEditForm {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: var(--md-sys-color-surface-container);
+  border-radius: var(--radius-md);
+  padding: 12px;
+}
+
+.categorySelect {
+  padding: 9px 12px;
+  border: 1.5px solid var(--md-sys-color-outline);
+  border-radius: var(--radius-md);
+  background: var(--md-sys-color-surface-container-lowest);
+  color: var(--md-sys-color-on-surface);
+  font-size: 14px;
+  font-family: inherit;
+  outline: none;
+  cursor: pointer;
+  transition: border-color 0.15s;
+}
+
+.categorySelect:focus {
+  border-color: var(--md-sys-color-primary);
+}
+
+.applyAllLabel {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--md-sys-color-on-surface);
+  cursor: pointer;
+  line-height: 1.4;
+}
+
+.applyAllCheckbox {
+  margin-top: 2px;
+  flex-shrink: 0;
+  accent-color: var(--md-sys-color-primary);
+  width: 15px;
+  height: 15px;
+  cursor: pointer;
+}
+
+.categoryEditActions {
+  display: flex;
+  gap: 8px;
+}
+
+.saveCategoryBtn {
+  flex: 1;
+  padding: 8px 0;
+  border: none;
+  border-radius: var(--radius-full);
+  background: var(--md-sys-color-primary);
+  color: var(--md-sys-color-on-primary);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.saveCategoryBtn:hover {
+  opacity: 0.88;
+}
+
+.cancelCategoryBtn {
+  padding: 8px 16px;
+  border: 1px solid var(--md-sys-color-outline);
+  border-radius: var(--radius-full);
+  background: transparent;
+  color: var(--md-sys-color-on-surface-variant);
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.cancelCategoryBtn:hover {
+  background: var(--md-sys-color-surface-container-high);
+}

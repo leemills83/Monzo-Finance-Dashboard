@@ -1,0 +1,109 @@
+.card {
+  grid-column: span 1;
+}
+
+.heading {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--md-sys-color-on-surface-variant);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: var(--space-md);
+}
+
+.stats {
+  display: flex;
+  align-items: center;
+  gap: var(--space-lg);
+  margin-bottom: var(--space-lg);
+}
+
+.stat {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.bigNum {
+  font-family: 'Google Sans Display', sans-serif;
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--md-sys-color-on-surface);
+  line-height: 1;
+}
+
+.streakOn {
+  color: #e65100;
+}
+
+.label {
+  font-size: 12px;
+  color: var(--md-sys-color-on-surface-variant);
+  font-weight: 500;
+}
+
+.sub {
+  font-size: 11px;
+  color: var(--md-sys-color-on-surface-variant);
+  opacity: 0.7;
+}
+
+.divider {
+  width: 1px;
+  height: 56px;
+  background: var(--md-sys-color-outline-variant);
+  flex-shrink: 0;
+}
+
+/* 14-day strip */
+.strip {
+  display: flex;
+  gap: 3px;
+  margin-bottom: 6px;
+}
+
+.stripDay {
+  flex: 1;
+  aspect-ratio: 1 / 1.3;
+  border-radius: 4px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 2px;
+  min-width: 0;
+}
+
+.stripFree {
+  background: rgba(46, 125, 50, 0.18);
+}
+
+.stripSpent {
+  background: rgba(211, 47, 47, 0.12);
+}
+
+.stripToday {
+  outline: 2px solid var(--md-sys-color-primary);
+  outline-offset: 1px;
+}
+
+.stripLabel {
+  font-size: 9px;
+  font-weight: 600;
+  color: var(--md-sys-color-on-surface-variant);
+}
+
+.stripLegend {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  color: var(--md-sys-color-on-surface-variant);
+}
+
+.stripSwatch {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+}

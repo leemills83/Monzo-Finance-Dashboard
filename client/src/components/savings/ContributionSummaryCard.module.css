@@ -1,0 +1,122 @@
+.card {}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: var(--space-md);
+  gap: var(--space-md);
+  flex-wrap: wrap;
+}
+
+.heading {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--md-sys-color-on-surface-variant);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: var(--space-sm);
+}
+
+.totals {
+  display: flex;
+  gap: var(--space-lg);
+}
+
+.totalCol {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+}
+
+.totalLabel {
+  font-size: 11px;
+  color: var(--md-sys-color-on-surface-variant);
+}
+
+.totalAmt {
+  font-family: 'Google Sans Display', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--md-sys-color-on-surface);
+}
+
+.totalAmtMuted {
+  font-size: 16px;
+  color: var(--md-sys-color-on-surface-variant);
+}
+
+.changeBadge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: var(--radius-full);
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: var(--space-md);
+}
+
+.changeUp { background: rgba(46, 125, 50, 0.1); color: #2e7d32; }
+.changeDown { background: rgba(211, 47, 47, 0.1); color: var(--md-sys-color-error); }
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.th {
+  text-align: left;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--md-sys-color-on-surface-variant);
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--md-sys-color-outline-variant);
+}
+
+.thNum {
+  text-align: right;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--md-sys-color-on-surface-variant);
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--md-sys-color-outline-variant);
+}
+
+.tr:hover { background: var(--md-sys-color-surface-container); }
+
+.td {
+  font-size: 13px;
+  color: var(--md-sys-color-on-surface);
+  padding: 8px 0;
+  border-bottom: 1px solid var(--md-sys-color-outline-variant);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.tdNum {
+  text-align: right;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--md-sys-color-on-surface);
+  padding: 8px 0;
+  border-bottom: 1px solid var(--md-sys-color-outline-variant);
+}
+
+.tdMuted { color: var(--md-sys-color-on-surface-variant); font-weight: 400; }
+
+.typeDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.dotISA { background: #00796b; }
+.dotPension { background: #3949ab; }
+.dotSavings { background: #2e7d32; }
+.dotOther { background: #f57c00; }

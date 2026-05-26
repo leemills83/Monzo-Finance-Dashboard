@@ -1,0 +1,326 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+}
+
+/* Summary strip */
+.summaryStrip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-md);
+}
+
+.summaryTile {
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+  color: white;
+}
+
+.tileLabel {
+  font-size: 12px;
+  opacity: 0.8;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  margin-bottom: var(--space-sm);
+}
+
+.tileValue {
+  font-family: 'Google Sans Display', sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.tileSub {
+  font-size: 12px;
+  opacity: 0.75;
+  margin-top: 4px;
+}
+
+/* Tile header row (label + edit btn) */
+.tileHeaderRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-sm);
+}
+
+.tileHeaderRow .tileLabel {
+  margin-bottom: 0;
+}
+
+.tileEditBtn {
+  background: rgba(255, 255, 255, 0.15);
+  border: none;
+  border-radius: var(--radius-sm);
+  color: white;
+  font-size: 13px;
+  padding: 2px 8px;
+  cursor: pointer;
+  line-height: 1.5;
+  transition: background 0.15s;
+  flex-shrink: 0;
+}
+
+.tileEditBtn:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* Inline baseline form inside tile */
+.tileForm {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 2px;
+}
+
+.tileInput {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 5px 8px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: var(--radius-sm);
+  background: rgba(0, 0, 0, 0.25);
+  color: white;
+  font-size: 12px;
+  outline: none;
+}
+
+.tileInput::placeholder { color: rgba(255, 255, 255, 0.45); }
+.tileInput:focus { border-color: rgba(255, 255, 255, 0.8); }
+.tileInput[type='date']::-webkit-calendar-picker-indicator { filter: invert(1) opacity(0.7); }
+
+.tileFormActions {
+  display: flex;
+  gap: 6px;
+}
+
+.tileSaveBtn {
+  flex: 1;
+  padding: 5px 10px;
+  border: none;
+  border-radius: var(--radius-full);
+  background: rgba(255, 255, 255, 0.9);
+  color: #1a237e;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.tileSaveBtn:hover { background: white; }
+
+.tileCancelBtn {
+  padding: 5px 10px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: var(--radius-full);
+  background: transparent;
+  color: white;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.tileCancelBtn:hover { background: rgba(255, 255, 255, 0.15); }
+
+/* "Not set" placeholder text */
+.tilePlaceholder {
+  font-size: 14px;
+  opacity: 0.55;
+  margin: var(--space-sm) 0 4px;
+  font-style: italic;
+}
+
+/* Account cards grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: var(--space-lg);
+  align-items: start;
+}
+
+/* Drag and drop */
+.draggable {
+  transition: transform 0.15s ease;
+}
+
+.dragOver {
+  outline: 2px dashed var(--md-sys-color-primary);
+  border-radius: var(--radius-lg);
+}
+
+/* Add account tile */
+.addAccountTile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  min-height: 140px;
+  border: 2px dashed var(--md-sys-color-outline);
+  border-radius: var(--radius-lg);
+  background: transparent;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+  padding: var(--space-xl);
+}
+
+.addAccountTile:hover {
+  border-color: var(--md-sys-color-primary);
+  background: var(--md-sys-color-primary-container);
+}
+
+.addAccountIcon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--md-sys-color-surface-container-high);
+  color: var(--md-sys-color-primary);
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s;
+}
+
+.addAccountTile:hover .addAccountIcon {
+  background: var(--md-sys-color-primary);
+  color: var(--md-sys-color-on-primary);
+}
+
+.addAccountLabel {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--md-sys-color-primary);
+}
+
+/* Analytics grid */
+.analyticsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: var(--space-lg);
+  align-items: start;
+}
+
+/* Pie card */
+.pieCard {
+  grid-column: span 1;
+}
+
+/* Projection card */
+.projectionCard {
+  grid-column: span 2;
+}
+
+.projectionHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: var(--space-md);
+  gap: var(--space-md);
+  flex-wrap: wrap;
+}
+
+.cardHeading {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--md-sys-color-on-surface-variant);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 2px;
+}
+
+.projectionNote {
+  font-size: 12px;
+  color: var(--md-sys-color-on-surface-variant);
+}
+
+.projectionLegend {
+  display: flex;
+  gap: var(--space-lg);
+  font-size: 12px;
+  margin-top: var(--space-sm);
+  flex-wrap: wrap;
+}
+
+/* Retirement target */
+.targetArea {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+}
+
+.targetForm {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.targetInput {
+  width: 110px;
+  padding: 5px 8px;
+  border: 1px solid var(--md-sys-color-outline);
+  border-radius: var(--radius-sm);
+  background: var(--md-sys-color-surface-container-low);
+  color: var(--md-sys-color-on-surface);
+  font-size: 13px;
+  outline: none;
+}
+
+.targetInput:focus { border-color: var(--md-sys-color-primary); }
+
+.targetSaveBtn {
+  padding: 5px 14px;
+  border: none;
+  border-radius: var(--radius-full);
+  background: var(--md-sys-color-primary);
+  color: var(--md-sys-color-on-primary);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.targetCancelBtn {
+  border: none;
+  background: none;
+  font-size: 14px;
+  cursor: pointer;
+  color: var(--md-sys-color-on-surface-variant);
+  padding: 4px;
+}
+
+.targetEditBtn {
+  padding: 5px 12px;
+  border: 1px dashed var(--md-sys-color-outline);
+  border-radius: var(--radius-full);
+  background: transparent;
+  color: var(--md-sys-color-on-surface-variant);
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.targetEditBtn:hover {
+  border-color: var(--md-sys-color-primary);
+  color: var(--md-sys-color-primary);
+  background: var(--md-sys-color-primary-container);
+}
+
+.targetHint {
+  font-size: 11px;
+  color: var(--md-sys-color-on-surface-variant);
+  text-align: right;
+}
+
+@media (max-width: 1100px) {
+  .summaryStrip { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 600px) {
+  .summaryStrip { grid-template-columns: 1fr; }
+  .projectionCard { grid-column: span 1; }
+  .analyticsGrid { grid-template-columns: 1fr; }
+}

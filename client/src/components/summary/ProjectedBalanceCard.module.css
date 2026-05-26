@@ -1,0 +1,40 @@
+.card {
+  grid-column: span 1;
+}
+
+.heading {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--md-sys-color-on-surface-variant);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: var(--space-md);
+}
+
+.amounts {
+  display: flex;
+  align-items: center;
+  gap: var(--space-lg);
+  margin-bottom: var(--space-md);
+}
+
+.label {
+  font-size: 12px;
+  color: var(--md-sys-color-on-surface-variant);
+  margin-bottom: 4px;
+}
+
+.amount {
+  font-family: 'Google Sans Display', sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.arrow {
+  font-size: 20px;
+  color: var(--md-sys-color-on-surface-variant);
+}
+
+.chart {
+  margin-top: var(--space-sm);
+}

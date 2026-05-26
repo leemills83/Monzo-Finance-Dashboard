@@ -1,0 +1,98 @@
+.card {
+  grid-column: span 1;
+}
+
+.heading {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--md-sys-color-on-surface-variant);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: var(--space-md);
+}
+
+.table {
+  display: flex;
+  flex-direction: column;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 72px 88px 56px;
+  gap: 4px;
+  align-items: center;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--md-sys-color-outline-variant);
+  font-size: 13px;
+}
+
+.row:last-child {
+  border-bottom: none;
+}
+
+.headerRow {
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--md-sys-color-on-surface-variant);
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  padding-bottom: var(--space-xs);
+}
+
+.catName {
+  color: var(--md-sys-color-on-surface);
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.amount {
+  color: var(--md-sys-color-on-surface-variant);
+  text-align: right;
+  font-size: 12px;
+}
+
+.change {
+  font-size: 12px;
+  font-weight: 600;
+  text-align: right;
+}
+
+.up {
+  color: var(--md-sys-color-error);
+}
+
+.down {
+  color: #2e7d32;
+}
+
+.flat {
+  color: var(--md-sys-color-on-surface-variant);
+}
+
+.newTag {
+  display: inline-block;
+  font-size: 9px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: var(--md-sys-color-secondary-container);
+  color: var(--md-sys-color-on-secondary-container);
+}
+
+.totalRow {
+  border-top: 2px solid var(--md-sys-color-outline-variant);
+  border-bottom: none;
+  padding-top: var(--space-sm);
+  margin-top: 2px;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.totalRow .amount {
+  font-weight: 700;
+  color: var(--md-sys-color-on-surface);
+}

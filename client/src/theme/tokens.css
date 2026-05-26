@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Google+Sans+Display:wght@400;500;700&family=Google+Sans+Text:wght@400;500&display=swap');
+
+:root {
+  /* MD3 Expressive Colour Scheme — teal/indigo primary, amber accent */
+  --md-sys-color-primary: #00796b;
+  --md-sys-color-on-primary: #ffffff;
+  --md-sys-color-primary-container: #b2dfdb;
+  --md-sys-color-on-primary-container: #004d40;
+
+  --md-sys-color-secondary: #3949ab;
+  --md-sys-color-on-secondary: #ffffff;
+  --md-sys-color-secondary-container: #c5cae9;
+  --md-sys-color-on-secondary-container: #1a237e;
+
+  --md-sys-color-tertiary: #f57c00;
+  --md-sys-color-on-tertiary: #ffffff;
+  --md-sys-color-tertiary-container: #ffe0b2;
+  --md-sys-color-on-tertiary-container: #e65100;
+
+  --md-sys-color-error: #ba1a1a;
+  --md-sys-color-on-error: #ffffff;
+  --md-sys-color-error-container: #ffdad6;
+  --md-sys-color-on-error-container: #410002;
+
+  --md-sys-color-background: #f5f5f0;
+  --md-sys-color-on-background: #1a1c18;
+  --md-sys-color-surface: #fafaf7;
+  --md-sys-color-on-surface: #1a1c18;
+  --md-sys-color-surface-variant: #dce5e0;
+  --md-sys-color-on-surface-variant: #404944;
+
+  --md-sys-color-outline: #707973;
+  --md-sys-color-outline-variant: #bfc9c3;
+
+  --md-sys-color-surface-container-lowest: #f5f7f4;
+  --md-sys-color-surface-container-low: #f0f4ef;
+  --md-sys-color-surface-container: #e4e9e3;
+  --md-sys-color-surface-container-high: #dfe3de;
+  --md-sys-color-surface-container-highest: #d9ddd8;
+
+  /* MD3 elevation tints */
+  --md-sys-color-shadow: #000000;
+  --md-sys-color-scrim: #000000;
+
+  /* Typography */
+  --md-sys-typescale-display-large-font: 'Google Sans Display', sans-serif;
+  --md-sys-typescale-headline-font: 'Google Sans', sans-serif;
+  --md-sys-typescale-body-font: 'Google Sans Text', sans-serif;
+  --md-sys-typescale-label-font: 'Google Sans Text', sans-serif;
+
+  /* Colour tokens for financial data */
+  --color-credit: #2e7d32;
+  --color-debit: #c62828;
+  --color-credit-surface: #e8f5e9;
+  --color-debit-surface: #ffebee;
+  --color-neutral: #546e7a;
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+
+  /* Border radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 28px;
+  --radius-full: 50px;
+
+  /* Shadows (MD3 elevation) */
+  --elevation-1: 0 1px 2px rgba(0,0,0,0.06), 0 1px 3px 1px rgba(0,0,0,0.04);
+  --elevation-2: 0 1px 2px rgba(0,0,0,0.06), 0 2px 6px 2px rgba(0,0,0,0.08);
+  --elevation-3: 0 4px 8px 3px rgba(0,0,0,0.12), 0 1px 3px rgba(0,0,0,0.06);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  height: 100%;
+  font-family: 'Google Sans Text', 'Roboto', sans-serif;
+  background: var(--md-sys-color-background);
+  color: var(--md-sys-color-on-background);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--md-sys-color-outline-variant);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--md-sys-color-outline);
+}
+
+/* MD3 card base */
+.md3-card {
+  background: var(--md-sys-color-surface-container-low);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  box-shadow: var(--elevation-1);
+  transition: box-shadow 0.2s ease;
+}
+
+.md3-card:hover {
+  box-shadow: var(--elevation-2);
+}
+
+.md3-card--elevated {
+  background: var(--md-sys-color-surface-container-lowest);
+  box-shadow: var(--elevation-2);
+}
+
+/* Amount colours */
+.amount--credit {
+  color: var(--color-credit);
+  font-weight: 600;
+}
+
+.amount--debit {
+  color: var(--color-debit);
+  font-weight: 600;
+}
+
+/* MD3 component overrides */
+md-filled-button {
+  --md-filled-button-container-color: var(--md-sys-color-primary);
+}
+
+md-outlined-text-field {
+  --md-outlined-text-field-outline-color: var(--md-sys-color-outline);
+}

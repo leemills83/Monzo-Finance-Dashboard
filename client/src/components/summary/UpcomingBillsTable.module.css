@@ -1,0 +1,377 @@
+.card {
+  grid-column: 1 / -1;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-md);
+}
+
+.heading {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--md-sys-color-on-surface-variant);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.addBtn {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 8px 20px;
+  border-radius: var(--radius-full);
+  border: none;
+  background: var(--md-sys-color-primary);
+  color: var(--md-sys-color-on-primary);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.addBtn:hover {
+  opacity: 0.9;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-md);
+}
+
+.search {
+  padding: 8px 14px;
+  border-radius: var(--radius-full);
+  border: 1.5px solid var(--md-sys-color-outline);
+  background: transparent;
+  font-size: 13px;
+  color: var(--md-sys-color-on-surface);
+  outline: none;
+  width: 200px;
+  transition: border-color 0.15s ease;
+}
+
+.search:focus {
+  border-color: var(--md-sys-color-primary);
+}
+
+.archivedToggle {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  font-size: 13px;
+  color: var(--md-sys-color-on-surface-variant);
+  cursor: pointer;
+}
+
+.clearBtn {
+  padding: 6px 14px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--md-sys-color-error);
+  background: transparent;
+  color: var(--md-sys-color-error);
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.clearBtn:hover {
+  background: var(--md-sys-color-error-container);
+}
+
+.tableWrapper {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.th {
+  text-align: left;
+  padding: var(--space-sm) var(--space-md);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--md-sys-color-on-surface-variant);
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  border-bottom: 2px solid var(--md-sys-color-outline-variant);
+  cursor: pointer;
+  white-space: nowrap;
+  user-select: none;
+}
+
+.th:hover {
+  color: var(--md-sys-color-primary);
+}
+
+.sortIcon {
+  font-size: 10px;
+  opacity: 0.7;
+}
+
+.row {
+  transition: background 0.1s ease;
+}
+
+.row:hover {
+  background: var(--md-sys-color-surface-container-low);
+}
+
+/* Cancelled rows — muted red with strikethrough */
+.rowCancelled {
+  background: rgba(211, 47, 47, 0.04);
+}
+
+.rowCancelled .td {
+  color: var(--md-sys-color-error);
+  opacity: 0.7;
+}
+
+.rowCancelled .billName {
+  text-decoration: line-through;
+}
+
+/* Paid rows — soft green tint */
+.rowPaid {
+  background: rgba(46, 125, 50, 0.06);
+}
+
+.rowPaid .td {
+  color: #388e3c;
+  opacity: 0.85;
+}
+
+.rowPaid .billName {
+  text-decoration: line-through;
+  text-decoration-color: rgba(56, 142, 60, 0.5);
+}
+
+.td {
+  padding: var(--space-sm) var(--space-md);
+  border-bottom: 1px solid var(--md-sys-color-outline-variant);
+  font-size: 14px;
+  color: var(--md-sys-color-on-surface);
+  vertical-align: middle;
+}
+
+.dueCell {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.dueDate {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--md-sys-color-on-surface);
+  white-space: nowrap;
+}
+
+.countdownNormal {
+  font-size: 11px;
+  color: var(--md-sys-color-on-surface-variant);
+  opacity: 0.75;
+}
+
+.countdownSoon {
+  font-size: 11px;
+  font-weight: 600;
+  color: #e65100;
+}
+
+.countdownOverdue {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--md-sys-color-error);
+}
+
+.billName {
+  font-weight: 500;
+}
+
+.billNotes {
+  font-size: 11px;
+  color: var(--md-sys-color-on-surface-variant);
+  margin-top: 2px;
+}
+
+.categoryChip {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: var(--radius-full);
+  background: var(--md-sys-color-secondary-container);
+  color: var(--md-sys-color-on-secondary-container);
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.freq {
+  font-size: 12px;
+  color: var(--md-sys-color-on-surface-variant);
+  text-transform: capitalize;
+}
+
+.actionsCell {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.editBtn {
+  font-size: 13px;
+  padding: 4px 8px;
+  border-color: var(--md-sys-color-outline-variant);
+}
+
+.actionBtn {
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--md-sys-color-outline);
+  background: transparent;
+  color: var(--md-sys-color-on-surface-variant);
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.actionBtn:hover {
+  background: var(--md-sys-color-surface-container);
+}
+
+.cancelToggle {
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  white-space: nowrap;
+  border: 1.5px solid transparent;
+}
+
+.cancelToggleOff {
+  background: rgba(46, 125, 50, 0.1);
+  color: #2e7d32;
+  border-color: rgba(46, 125, 50, 0.3);
+}
+
+.cancelToggleOff:hover {
+  background: rgba(211, 47, 47, 0.08);
+  color: var(--md-sys-color-error);
+  border-color: rgba(211, 47, 47, 0.3);
+}
+
+.cancelToggleOn {
+  background: rgba(211, 47, 47, 0.1);
+  color: var(--md-sys-color-error);
+  border-color: rgba(211, 47, 47, 0.3);
+}
+
+.cancelToggleOn:hover {
+  background: rgba(46, 125, 50, 0.1);
+  color: #2e7d32;
+  border-color: rgba(46, 125, 50, 0.3);
+}
+
+
+.amountMuted {
+  font-size: 14px;
+  color: var(--md-sys-color-on-surface-variant);
+  opacity: 0.6;
+}
+
+.paidBtn {
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  border: 1.5px solid var(--md-sys-color-outline-variant);
+  background: transparent;
+  color: var(--md-sys-color-on-surface-variant);
+  font-size: 11px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  white-space: nowrap;
+}
+
+.paidBtn:hover {
+  border-color: #2e7d32;
+  color: #2e7d32;
+  background: rgba(46, 125, 50, 0.06);
+}
+
+.paidBtnActive {
+  border-color: #2e7d32;
+  background: rgba(46, 125, 50, 0.12);
+  color: #2e7d32;
+  font-weight: 600;
+}
+
+.paidBtnActive:hover {
+  background: rgba(46, 125, 50, 0.2);
+}
+
+/* Auto-detected paid — teal/blue to distinguish from manual */
+.paidBtnAuto {
+  border-color: var(--md-sys-color-primary);
+  background: var(--md-sys-color-primary-container);
+  color: var(--md-sys-color-on-primary-container);
+  font-weight: 600;
+}
+
+.paidBtnAuto:hover {
+  opacity: 0.8;
+}
+
+.paidNA {
+  color: var(--md-sys-color-on-surface-variant);
+  opacity: 0.4;
+  font-size: 14px;
+}
+
+.emptyRow {
+  text-align: center;
+  padding: var(--space-xl);
+  color: var(--md-sys-color-on-surface-variant);
+  font-size: 13px;
+}
+
+.footerRow .totalLabel {
+  padding: var(--space-xs) var(--space-md);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--md-sys-color-on-surface-variant);
+  text-align: right;
+  border-top: 1px solid var(--md-sys-color-outline-variant);
+}
+
+.footerRow .totalAmount {
+  padding: var(--space-xs) var(--space-md);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--md-sys-color-on-surface-variant);
+  border-top: 1px solid var(--md-sys-color-outline-variant);
+}
+
+/* Last footer row — the "total" total — gets stronger styling */
+.footerRowTotal .totalLabel {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--md-sys-color-on-surface);
+  border-top: 2px solid var(--md-sys-color-outline-variant);
+  padding-top: var(--space-sm);
+}
+
+.footerRowTotal .totalAmount {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--color-debit);
+  border-top: 2px solid var(--md-sys-color-outline-variant);
+  padding-top: var(--space-sm);
+}

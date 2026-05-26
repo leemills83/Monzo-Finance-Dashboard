@@ -1,0 +1,74 @@
+.container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #e0f7fa 0%, #e8eaf6 50%, #fff3e0 100%);
+  padding: var(--space-lg);
+}
+
+.card {
+  background: var(--md-sys-color-surface-container-lowest);
+  border-radius: var(--radius-xl);
+  padding: var(--space-2xl);
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+  box-shadow: var(--elevation-3);
+}
+
+.logo {
+  font-size: 56px;
+  margin-bottom: var(--space-md);
+}
+
+.title {
+  font-family: 'Google Sans Display', sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--md-sys-color-on-surface);
+  margin-bottom: var(--space-sm);
+}
+
+.subtitle {
+  font-size: 15px;
+  color: var(--md-sys-color-on-surface-variant);
+  line-height: 1.5;
+  margin-bottom: var(--space-xl);
+}
+
+.googleBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: 14px 28px;
+  border-radius: var(--radius-full);
+  background: var(--md-sys-color-primary);
+  color: white;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+  transition: opacity 0.15s ease, transform 0.15s ease;
+  box-shadow: var(--elevation-2);
+}
+
+.googleBtn:hover {
+  opacity: 0.92;
+  transform: translateY(-1px);
+  box-shadow: var(--elevation-3);
+}
+
+.googleIcon {
+  width: 20px;
+  height: 20px;
+  background: white;
+  border-radius: 3px;
+  padding: 1px;
+}
+
+.privacy {
+  margin-top: var(--space-lg);
+  font-size: 12px;
+  color: var(--md-sys-color-on-surface-variant);
+  line-height: 1.5;
+}

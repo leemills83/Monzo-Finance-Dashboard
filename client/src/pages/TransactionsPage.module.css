@@ -1,0 +1,142 @@
+.page {}
+
+.tableCard {
+  background: var(--md-sys-color-surface-container-low);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--elevation-1);
+  overflow: hidden;
+}
+
+.tableHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-md) var(--space-lg);
+  border-bottom: 1px solid var(--md-sys-color-outline-variant);
+}
+
+.heading {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--md-sys-color-on-surface);
+}
+
+.summary {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-size: 14px;
+}
+
+.separator {
+  color: var(--md-sys-color-outline);
+}
+
+.colHeaders {
+  display: grid;
+  grid-template-columns: 110px 1fr 130px 140px 120px;
+  align-items: center;
+  padding: var(--space-sm) var(--space-lg);
+  background: var(--md-sys-color-surface-container);
+  border-bottom: 2px solid var(--md-sys-color-outline-variant);
+  gap: var(--space-md);
+}
+
+.colHeader {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--md-sys-color-on-surface-variant);
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  cursor: pointer;
+  user-select: none;
+  white-space: nowrap;
+}
+
+.colHeader:hover {
+  color: var(--md-sys-color-primary);
+}
+
+.colDate { }
+.colName { }
+.colCategory { }
+.colAccount { }
+.colAmount { text-align: right; }
+
+.sortIcon {
+  font-size: 10px;
+  opacity: 0.7;
+}
+
+.tableBody {
+  overflow-y: auto;
+  max-height: 650px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 110px 1fr 130px 140px 120px;
+  align-items: center;
+  gap: var(--space-md);
+  padding: 10px var(--space-lg);
+  border-bottom: 1px solid var(--md-sys-color-outline-variant);
+  border-left: 3px solid transparent;
+  transition: background 0.1s ease;
+  min-height: 52px;
+  cursor: pointer;
+}
+
+.row:hover {
+  background: var(--md-sys-color-surface-container);
+}
+
+.rowCredit {
+  border-left-color: var(--color-credit);
+}
+
+.cell {
+  font-size: 13px;
+  color: var(--md-sys-color-on-surface);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.txName {
+  font-weight: 500;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.txNotes {
+  font-size: 11px;
+  color: var(--md-sys-color-on-surface-variant);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.categoryChip {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+  background: var(--md-sys-color-secondary-container);
+  color: var(--md-sys-color-on-secondary-container);
+  font-size: 11px;
+  font-weight: 500;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+  white-space: nowrap;
+}
+
+.loading, .empty {
+  padding: var(--space-2xl);
+  text-align: center;
+  color: var(--md-sys-color-on-surface-variant);
+  font-size: 14px;
+}

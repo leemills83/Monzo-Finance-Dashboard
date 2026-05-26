@@ -1,0 +1,121 @@
+.card {}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: var(--space-md);
+  gap: var(--space-md);
+}
+
+.heading {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--md-sys-color-on-surface-variant);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 2px;
+}
+
+.period {
+  font-size: 12px;
+  color: var(--md-sys-color-on-surface-variant);
+  opacity: 0.7;
+}
+
+.rateBadge {
+  padding: 3px 10px;
+  border-radius: var(--radius-full);
+  border: 1.5px solid;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.rateDisplay {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-md);
+}
+
+.rateNum {
+  font-family: 'Google Sans Display', sans-serif;
+  font-size: 40px;
+  font-weight: 700;
+  letter-spacing: -1px;
+  line-height: 1;
+}
+
+.rateOf {
+  font-size: 14px;
+  color: var(--md-sys-color-on-surface-variant);
+}
+
+.barWrap {
+  margin-bottom: var(--space-md);
+}
+
+.bar {
+  height: 6px;
+  background: var(--md-sys-color-surface-container-highest);
+  border-radius: 3px;
+  overflow: hidden;
+  margin-bottom: 4px;
+  position: relative;
+}
+
+.barFill {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.5s ease;
+}
+
+.barLabel {
+  font-size: 10px;
+  color: var(--md-sys-color-on-surface-variant);
+  text-align: right;
+  display: block;
+}
+
+.rows {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  border: 1px solid var(--md-sys-color-outline-variant);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  background: var(--md-sys-color-surface-container-low);
+  font-size: 13px;
+}
+
+.rowIndent {
+  padding-left: 24px;
+  background: var(--md-sys-color-surface-container);
+}
+
+.rowTotal {
+  background: var(--md-sys-color-primary-container);
+}
+
+.rowLabel {
+  color: var(--md-sys-color-on-surface-variant);
+}
+
+.rowVal {
+  font-weight: 600;
+  color: var(--md-sys-color-on-surface);
+}
+
+.rowValBold {
+  font-size: 15px;
+  color: var(--md-sys-color-primary);
+}
