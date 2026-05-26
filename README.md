@@ -1,6 +1,6 @@
 # Finance Dashboard
 
-A personal finance dashboard that pulls read-only data from your Google Sheets (Monzo export + bills spreadsheet) and presents it as a rich, interactive web app. All data lives locally in your browser via IndexedDB — nothing is ever written back to your sheets.
+A personal finance dashboard that pulls read-only transaction data from your Monzo Google Sheets export and presents it as a rich, interactive web app. All data lives locally in your browser via IndexedDB — nothing is ever written back to your sheets.
 
 ---
 
@@ -59,9 +59,7 @@ A personal finance dashboard that pulls read-only data from your Google Sheets (
 
 - **Node.js** 18 or later
 - **npm** 9 or later
-- A Google account with:
-  - A **Monzo transactions** spreadsheet in Google Drive (exported from the Monzo app)
-  - Optionally an **Income, Bills & Savings** spreadsheet under `Documents/Finance/`
+- A Google account with a **Monzo transactions** spreadsheet in Google Drive (exported from the Monzo app)
 
 ---
 
@@ -161,12 +159,13 @@ Open **http://localhost:5173** and click **Sign in with Google**.
 | `Description` | Additional detail |
 | `Money Out` / `Money In` | Absolute amounts |
 
-### Income, Bills & Savings spreadsheet
-- File path: `Documents/Finance/Income, Bills & Savings`
-- The **second tab** is read for bills data
-- Expected columns: `Name`, `Category`, `Amount`, `Due Day`, `Frequency`, `Active`, `Notes`
-
 Column names are matched case-insensitively, so minor formatting differences are tolerated.
+
+---
+
+## Bills
+
+Bills are managed entirely within the app — no external spreadsheet required. Add them manually via the **Add Bill** button on the Summary page. Each bill has a name, category, amount, next due date, and frequency. Bills are stored locally in your browser's IndexedDB and persist across sessions.
 
 ---
 
@@ -174,9 +173,8 @@ Column names are matched case-insensitively, so minor formatting differences are
 
 - The app has **read-only** access to your Google Sheets — no data is ever written back
 - OAuth tokens are stored server-side in the Express session, never exposed to the browser
-- Transaction data and bills are cached locally in your browser's IndexedDB (RxDB)
-- Bills added manually via the UI are stored only in your browser — they are not synced to Google Sheets
-- Category overrides are stored in `localStorage`
+- Transaction data is cached locally in your browser's IndexedDB (RxDB)
+- Bills, savings accounts, and category overrides are stored only in your browser
 - Signing out clears the server session; your local browser data (RxDB) persists across sign-outs
 
 ---
@@ -196,7 +194,7 @@ Finance Dashboard/
 │       └── utils/            # UK bank holidays, date helpers
 └── server/                   # Express backend
     └── src/
-        ├── routes/           # /auth/*, /api/transactions, /api/bills
+        ├── routes/           # /auth/*, /api/transactions
         ├── services/         # Google OAuth client, Sheets reader
         └── middleware/       # requireAuth
 ```
@@ -225,7 +223,7 @@ Point a static file host at `client/dist/` and ensure the server's `CLIENT_URL` 
 
 ## Syncing Data
 
-- Data is fetched from Google Sheets on first load and cached for **5 minutes**
+- Transaction data is fetched from Google Sheets on first load and cached for **5 minutes**
 - The cache refreshes automatically when you refocus the browser tab
 - Click the **Sync** button in the top bar to force an immediate refresh
 - A timestamp shows when data was last synced
